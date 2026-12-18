@@ -1,5 +1,5 @@
 {
-  "originHash" : "68f61f6be42b2dbc0405481d0be9e1c47a9bdd513839356b7a521b9f5aea701d",
+  "originHash" : "7b1913af2e21b619e259c61e87742aff50a1612c135e2c7cfc4c805ccd43852f",
   "pins" : [
     {
       "identity" : "anycodable",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/stadiamaps/stadiamaps-api-swift",
       "state" : {
-        "revision" : "232878311cba0cc43c43e6b7b994215f3d7ea65c",
-        "version" : "7.0.1"
+        "revision" : "9fe94cb78c07516bc57a587e2b07b0b0fcb7d177",
+        "version" : "9.0.0"
       }
     }
   ],
